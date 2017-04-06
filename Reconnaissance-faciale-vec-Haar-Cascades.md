@@ -19,3 +19,11 @@ Il a fallu ensuite en extraire les caractéristiques. Les caractéristiques de H
 ![](http://docs.opencv.org/trunk/haar_features.jpg)
 
 Toutes les caractéristiques sont représentées par une valeur unique obtenue en soustrayant une somme de pixels sous un rectangle blanc et sous un rectangle noir.
+
+## Reconnaître les zones d'intérêt
+
+Les caractéristiques précédemment définies permettent lorsque l'on analyse une image de détecter des zones d'intérêt. En prenant une image contenant un visage, il est possible de reconnaître a zone contenant les yeux.
+
+![](http://docs.opencv.org/trunk/haar.png)
+
+Sur cette image, on voit que les caractéristiques de Haar se concentre sur la propriété que la région des yeux est plus sombre que la région du nez et des joues.
