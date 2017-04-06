@@ -10,7 +10,7 @@ _voir [Wikipedia](https://fr.wikipedia.org/wiki/Caract%C3%A9ristiques_pseudo-Haa
 
 ## La détection d'objets avec les _Haar-like features_
 
-_repris de [docs.opencv.org](http://docs.opencv.org/trunk/d7/d8b/tutorial_py_face_detection.html)_
+_repris, traduit et adapté de [docs.opencv.org](http://docs.opencv.org/trunk/d7/d8b/tutorial_py_face_detection.html)_
 
 Dans le contexte, nous souhaitons reconnaître des visages (_face detection_). Initialement, il a fallu nourrir l'algorithme avec un grand nombre d'images _positives_, c'est-à-dire des images qui contiennent l'objet que l'on souhaite reconnaître (ici des visages) en plus d'images négatives. Ceci dans le but d'entraîner le classificateur.
 
