@@ -54,6 +54,15 @@ Sur cette image, on voit que les caractéristiques de Haar se concentre sur la p
 
 # Comment fonctionne le code
 
+
 # Résultats obtenus
+
+## Problèmes
+L'application dépend de beaucoup d'aspects pour fonctionner correctement, notamment :
+* Illumination de la pièce ainsi que du visage. Si le visage est trop éclairé, on ne pourra pas forcément reconnaître certains aspects de ce dernier. De même si il est trop sombre.
+* S'il y a une présence ou une absence de caractéristiques particulières comme par exemples : Une coupte de cheveux spécial, une moustache, de la barbe ou des lunettes.
+* Si l'expression faciale déforme trop le visage (grimaces)
+* Si d'autres objets interviennent dans le champ de vision de la caméra.
+* Si l'orientation du visage n'est pas assez de face avec la caméra.
 
 # Conclusion
